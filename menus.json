@@ -1,0 +1,68 @@
+{
+  "root": {
+    "title": "منوی اصلی",
+    "children": [
+      {
+        "id": "patients",
+        "title": "🏥 مراجعین مراکز درمانی",
+        "children": []
+      },
+      {
+        "id": "students",
+        "title": "🎓 دانشجویان",
+        "children": [
+          {
+            "id": "processes",
+            "title": "📑 فرآیندها",
+            "children": [
+              {"id": "p1", "title": "فرآیند تست 1", "url": "https://example.com/p1"},
+              {"id": "p2", "title": "فرآیند تست 2", "url": "https://example.com/p2"},
+              {"id": "p3", "title": "فرآیند تست 3", "url": "https://example.com/p3"}
+            ]
+          },
+          {
+            "id": "systems",
+            "title": "💻 سامانه‌ها",
+            "children": [
+              {"id": "s1", "title": "سامانه تست 1", "url": "https://example.com/1"},
+              {"id": "s2", "title": "سامانه تست 2", "url": "https://example.com/2"},
+              {"id": "s3", "title": "سامانه تست 3", "url": "https://example.com/3"},
+              {"id": "s4", "title": "سامانه تست 4", "url": "https://example.com/4"},
+              {"id": "s5", "title": "سامانه تست 5", "url": "https://example.com/5"},
+              {"id": "s6", "title": "سامانه تست 6", "url": "https://example.com/6"},
+              {"id": "s7", "title": "سامانه تست 7", "url": "https://example.com/7"},
+              {"id": "s8", "title": "سامانه تست 8", "url": "https://example.com/8"},
+              {"id": "s9", "title": "سامانه تست 9", "url": "https://example.com/9"},
+              {"id": "s10", "title": "سامانه تست 10", "url": "https://example.com/10"},
+              {"id": "s11", "title": "سامانه تست 11", "url": "https://example.com/11"},
+              {"id": "s12", "title": "سامانه تست 12", "url": "https://example.com/12"},
+              {"id": "s13", "title": "سامانه تست 13", "url": "https://example.com/13"},
+              {"id": "s14", "title": "سامانه تست 14", "url": "https://example.com/14"},
+              {"id": "s15", "title": "سامانه تست 15", "url": "https://example.com/15"},
+              {"id": "s16", "title": "سامانه تست 16", "url": "https://example.com/16"},
+              {"id": "s17", "title": "سامانه تست 17", "url": "https://example.com/17"},
+              {"id": "s18", "title": "سامانه تست 18", "url": "https://example.com/18"},
+              {"id": "s19", "title": "سامانه تست 19", "url": "https://example.com/19"},
+              {"id": "s20", "title": "سامانه تست 20", "url": "https://example.com/20"}
+            ]
+          },
+          {
+            "id": "notices",
+            "title": "📢 اطلاعیه‌های مهم",
+            "children": []
+          },
+          {
+            "id": "contact",
+            "title": "📞 ارتباط با مدیر گروه یا آموزش",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "faculty",
+        "title": "👨‍🏫 اعضای هیئت علمی",
+        "children": []
+      }
+    ]
+  }
+}
